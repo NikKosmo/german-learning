@@ -98,3 +98,11 @@ study_plan/
 # recreates on demand, not something a clone needs. Tracked until 2026-09-20.
 flashcards/scripts/failed_words.txt
 flashcards/scripts/validator_verdicts.jsonl
+
+# =============================================================================
+# Raw third-party transcripts (research input, not ours to publish)
+# =============================================================================
+# The Language Jones video transcripts that resources/language_jones/SUMMARY.md
+# was written from. Kept locally; only the summary is committed.
+resources/language_jones/*.txt
+resources/language_jones/vtt/
