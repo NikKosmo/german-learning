@@ -227,8 +227,8 @@ def check_prerequisites() -> None:
             f"anthropic SDK installed: {HAS_SDK}, ANTHROPIC_API_KEY set: {bool(api_key)}, "
             f"claude_runner importable: {HAS_RUNNER}. "
             "If claude_runner is False, the venv most likely holds the unrelated PyPI "
-            "'claude-runner' package — reinstall from "
-            "git+https://github.com/NikKosmo/claude-runner.git@main"
+            "'claude-runner' package — reinstall with "
+            "`pip install -r requirements.txt`, which pins the git release"
         )
         sys.exit(1)
     # Validation needs at least one validator that can actually ANSWER. Checking

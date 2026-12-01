@@ -12,7 +12,7 @@ anthropic>=0.40.0
 # Claude CLI wrapper (fallback when ANTHROPIC_API_KEY is not set).
 # MUST be the git URL: `claude-runner` on PyPI is an unrelated package by a
 # different author. Same module name, same import, different behaviour.
-claude-runner @ git+https://github.com/NikKosmo/claude-runner.git@main
+claude-runner @ git+https://github.com/NikKosmo/claude-runner.git@v0.1.0
 
 # JSON Schema validation (used by card_generator.py)
 jsonschema>=4.0.0
