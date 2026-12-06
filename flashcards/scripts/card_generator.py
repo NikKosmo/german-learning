@@ -91,7 +91,7 @@ PENDING_CARDS_SCHEMA = paths.FLASHCARDS_SCRIPTS / "pending_cards_schema.json"
 FAILED_WORDS_FILE = paths.FLASHCARDS_SCRIPTS / "failed_words.txt"
 VALIDATOR_VERDICTS_FILE = paths.FLASHCARDS_SCRIPTS / "validator_verdicts.jsonl"
 GENERATION_MODEL = "claude-sonnet-5"
-CODEX_PATH = "/usr/local/bin/codex"
+CODEX_PATH = paths.CODEX_PATH
 
 # No Codex model id is pinned here, deliberately. Pinning one has now killed this
 # validator twice: gpt-5.2 was rejected outright in 2026, and gpt-5.4 returned
